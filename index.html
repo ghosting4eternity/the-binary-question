@@ -1,0 +1,485 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>1 + 1 = 10? — The Binary Question</title>
+
+    <meta name="description" content="An interactive exploration of binary numbers, number systems, and the mathematics behind 1 + 1 = 10.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    
+
+<header class="site-header" id="top">
+    <div class="header-brand">
+        <a href="#" class="brand-mark">B.02</a>
+        <span class="brand-name">THE BINARY QUESTION</span>
+        <span class="brand-edition">EXPLORABLE / 001</span>
+    </div>
+
+    <nav class="nav-links" aria-label="Main navigation">
+        <a href="#mystery">THE MYSTERY</a>
+        <a href="#counter">COUNTING</a>
+        <a href="#addition">ADDITION</a>
+        <a href="#history">HISTORY</a>
+        <a href="#computers">COMPUTERS</a>
+        <a href="#challenge">CHALLENGE</a>
+    </nav>
+</header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-text">
+                    <span class="eyebrow">A MATHEMATICAL CURIOSITY</span>
+
+                    <h1>
+                        1 <span>+</span> 1
+                        <br>
+                        <span class="equals">=</span>
+                        <span class="answer">10</span><span class="question">?</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Two ones make ten?
+                        Something doesn't seem right.
+                        Unless, of course, we're counting differently.
+                    </p>
+
+                    <a href="#mystery" class="explore-button">
+                        EXPLORE THE IDEA <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="visual-top">
+                        <span>FIG. 01</span>
+                        <span>BASE CONVERSION</span>
+                    </div>
+
+                    <div class="digit-display">
+                        <div class="digit">0</div>
+                        <div class="digit selected">1</div>
+                        <div class="digit">10</div>
+                    </div>
+
+                    <div class="digit-labels">
+                        <span>ZERO</span>
+                        <span>ONE</span>
+                        <span>TWO</span>
+                    </div>
+
+                    <div class="visual-bottom">
+                        <span>DECIMAL → BINARY</span>
+                        <span>01 / 10</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-footer">
+                <span>MATHEMATICS / COMPUTER SCIENCE</span>
+                <span>SCROLL TO BEGIN ↓</span>
+            </div>
+
+        </section>
+
+        <section class="mystery-section" id="mystery">
+
+            <span class="eyebrow">01 — THE QUESTION</span>
+
+            <h2>
+                Isn't one plus one<br>
+                supposed to be two?
+            </h2>
+
+            <p>
+                That's what we have always been taught.
+                And mathematically, nothing is wrong with it.
+            </p>
+
+            <p>
+                But there is more than one way to represent numbers.
+                In the binary number system, the same calculation
+                is written differently.
+            </p>
+
+            <div class="equation">
+                <span>1 + 1</span>
+                <span class="arrow">→</span>
+                <span class="result">10</span>
+            </div>
+
+            <p class="note">
+                The value remains the same. Only the representation changes.
+            </p>
+
+        </section>
+
+
+<section class="number-lab" id="counter">
+    <div class="section-heading">
+        <span class="eyebrow">02 / THE EXPERIMENT</span>
+        <h2>Two ways to write<br>the same number.</h2>
+        <p>
+            Decimal and binary describe the same quantities.
+            They simply use different rules to write them.
+        </p>
+    </div>
+
+    <div class="number-panel">
+        <div class="number-display">
+            <div class="number-card">
+                <span class="number-label">DECIMAL · BASE 10</span>
+                <div class="number-value" id="decimalValue">2</div>
+                <span class="number-caption">The system we use every day.</span>
+            </div>
+
+            <div class="conversion-symbol">=</div>
+
+            <div class="number-card binary-card">
+                <span class="number-label">BINARY · BASE 2</span>
+                <div class="number-value" id="binaryValue">10</div>
+                <span class="number-caption">A system with only 0 and 1.</span>
+            </div>
+        </div>
+
+        <div class="counter-controls">
+            <button id="decreaseNumber" class="counter-button" aria-label="Decrease number">−</button>
+            <span id="currentNumber">2</span>
+            <button id="increaseNumber" class="counter-button" aria-label="Increase number">+</button>
+        </div>
+
+        <p class="counter-note" id="counterNote">
+            Decimal 2 is written as 10 in binary.
+        </p>
+    </div>
+</section>
+
+
+<section class="addition-lab" id="addition">
+    <div class="section-heading">
+        <span class="eyebrow">03 / THE ADDITION</span>
+        <h2>So, why does<br>1 + 1 = 10?</h2>
+        <p>
+            In decimal, adding two ones gives us two.
+            But binary has no digit for two. So what happens?
+        </p>
+    </div>
+
+    <div class="addition-panel">
+        <div class="addition-equation">
+            <div class="addition-number">
+                <span class="addition-label">FIRST NUMBER</span>
+                <span>1</span>
+            </div>
+
+            <div class="addition-number">
+                <span class="addition-label">SECOND NUMBER</span>
+                <span>+ 1</span>
+            </div>
+
+            <div class="addition-line"></div>
+
+            <div class="addition-result" id="additionResult">
+                ?
+            </div>
+        </div>
+
+        <button class="reveal-button" id="revealAddition">
+            Reveal the answer <span>↗</span>
+        </button>
+
+        <p class="addition-explanation" id="additionExplanation">
+            What happens when we add two binary ones?
+        </p>
+    </div>
+
+    <div class="binary-rules">
+        <span class="eyebrow">THE FOUR RULES OF BINARY ADDITION</span>
+
+        <div class="binary-rule-grid">
+            <div class="binary-rule">
+                <span>0 + 0</span>
+                <strong>0</strong>
+            </div>
+            <div class="binary-rule">
+                <span>0 + 1</span>
+                <strong>1</strong>
+            </div>
+            <div class="binary-rule">
+                <span>1 + 0</span>
+                <strong>1</strong>
+            </div>
+            <div class="binary-rule highlight-rule">
+                <span>1 + 1</span>
+                <strong>10</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="history-lab" id="history">
+    <div class="section-heading">
+        <span class="eyebrow">04 / A BRIEF HISTORY</span>
+        <h2>Before computers,<br>there was binary.</h2>
+        <p>
+            The idea of representing numbers with just two symbols
+            has a much longer history than the machines that use it today.
+        </p>
+    </div>
+
+    <div class="history-timeline">
+
+        <article class="history-event">
+            <div class="history-marker"></div>
+            <div class="history-year">c. 1600</div>
+            <div class="history-content">
+                <span class="history-tag">EARLY EXPLORATION</span>
+                <h3>Thomas Harriot</h3>
+                <p>
+                    English mathematician Thomas Harriot explored
+                    representing numbers using only 0 and 1 in
+                    manuscripts that remained unpublished during
+                    his lifetime.
+                </p>
+            </div>
+        </article>
+
+        <article class="history-event">
+            <div class="history-marker"></div>
+            <div class="history-year">1670</div>
+            <div class="history-content">
+                <span class="history-tag">A PUBLISHED IDEA</span>
+                <h3>Juan Caramuel</h3>
+                <p>
+                    In his work <em>Mathesis Biceps</em>, Caramuel
+                    discussed several number bases, including
+                    base 2. It was an early published treatment
+                    of binary notation.
+                </p>
+            </div>
+        </article>
+
+        <article class="history-event">
+            <div class="history-marker"></div>
+            <div class="history-year">1679 / 1703</div>
+            <div class="history-content">
+                <span class="history-tag">BINARY ARITHMETIC</span>
+                <h3>Gottfried Wilhelm Leibniz</h3>
+                <p>
+                    Leibniz developed a systematic binary arithmetic
+                    in 1679. Later, he presented the system publicly
+                    in his 1703 paper, explaining how numbers and
+                    calculations could work with only two digits.
+                </p>
+            </div>
+        </article>
+
+        <article class="history-event">
+            <div class="history-marker"></div>
+            <div class="history-year">1854</div>
+            <div class="history-content">
+                <span class="history-tag">MATHEMATICAL LOGIC</span>
+                <h3>George Boole</h3>
+                <p>
+                    Boole published <em>An Investigation of the Laws
+                    of Thought</em>. His work developed an algebra
+                    of logic, now known as Boolean algebra, which
+                    later became fundamental to digital circuits.
+                </p>
+            </div>
+        </article>
+
+        <article class="history-event">
+            <div class="history-marker"></div>
+            <div class="history-year">1937–1948</div>
+            <div class="history-content">
+                <span class="history-tag">THE COMPUTER CONNECTION</span>
+                <h3>Claude Shannon</h3>
+                <p>
+                    Shannon showed how Boolean algebra could describe
+                    electrical switching circuits in his 1937
+                    master's thesis. His 1948 work on information
+                    theory helped establish the mathematical
+                    foundations of digital communication.
+                </p>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="history-ending">
+        <span class="eyebrow">THE BIG PICTURE</span>
+        <p>
+            An idea explored in mathematics eventually became
+            one of the foundations of the digital world.
+        </p>
+        <span class="history-equation">0 + 1 = EVERYTHING?</span>
+    </div>
+</section>
+
+<section class="computer-lab" id="computers">
+    <div class="section-heading">
+        <span class="eyebrow">04 / INSIDE THE MACHINE</span>
+        <h2>How does a computer<br>read a number?</h2>
+        <p>
+            Computers represent information using bits.
+            Each bit can hold one of two values: 0 or 1.
+            Eight bits together make a byte.
+        </p>
+    </div>
+
+    <div class="computer-panel">
+        <div class="byte-header">
+            <div>
+                <span class="eyebrow">INTERACTIVE BYTE</span>
+                <h3>Eight little switches.</h3>
+            </div>
+            <span class="byte-count" id="bitCount">0 / 8 ON</span>
+        </div>
+
+        <div class="bit-grid" id="bitGrid">
+            <button class="bit" data-bit="0" aria-label="Bit 1, value 0" aria-pressed="false">0</button>
+            <button class="bit" data-bit="1" aria-label="Bit 2, value 0" aria-pressed="false">0</button>
+            <button class="bit" data-bit="2" aria-label="Bit 3, value 0" aria-pressed="false">0</button>
+            <button class="bit" data-bit="3" aria-label="Bit 4, value 0" aria-pressed="false">0</button>
+            <button class="bit" data-bit="4" aria-label="Bit 5, value 0" aria-pressed="false">0</button>
+            <button class="bit" data-bit="5" aria-label="Bit 6, value 0" aria-pressed="false">0</button>
+            <button class="bit" data-bit="6" aria-label="Bit 7, value 0" aria-pressed="false">0</button>
+            <button class="bit" data-bit="7" aria-label="Bit 8, value 0" aria-pressed="false">0</button>
+        </div>
+
+        <div class="bit-values">
+            <span>128</span>
+            <span>64</span>
+            <span>32</span>
+            <span>16</span>
+            <span>8</span>
+            <span>4</span>
+            <span>2</span>
+            <span>1</span>
+        </div>
+
+        <div class="byte-result">
+            <div>
+                <span class="number-label">BINARY VALUE</span>
+                <strong id="byteBinary">00000000</strong>
+            </div>
+            <div>
+                <span class="number-label">DECIMAL VALUE</span>
+                <strong id="byteDecimal">0</strong>
+            </div>
+        </div>
+
+        <button class="reset-bits" id="resetBits">RESET BYTE ↺</button>
+    </div>
+
+    <p class="computer-note">
+        A bit is a binary digit. A byte is a group of eight bits.
+        Each position in this byte has a value, from 128 down to 1.
+    </p>
+</section>
+
+
+<section class="challenge-lab" id="challenge">
+    <div class="section-heading">
+        <span class="eyebrow">05 / TEST YOUR UNDERSTANDING</span>
+        <h2>One last question.<br>Or three.</h2>
+        <p>
+            No calculator needed. Just think about what
+            binary is actually doing.
+        </p>
+    </div>
+
+    <div class="quiz-panel">
+        <div class="quiz-top">
+            <span class="eyebrow" id="questionProgress">QUESTION 01 / 03</span>
+            <span class="quiz-score" id="liveScore">SCORE: 0</span>
+        </div>
+
+        <div class="quiz-progress">
+            <div class="quiz-progress-fill" id="progressFill"></div>
+        </div>
+
+        <div id="questionArea">
+            <h3 class="quiz-question" id="questionText">
+                What is the binary representation of decimal 2?
+            </h3>
+
+            <div class="quiz-options" id="answerOptions">
+                <button class="quiz-option" data-answer="0">01</button>
+                <button class="quiz-option" data-answer="1">10</button>
+                <button class="quiz-option" data-answer="2">11</button>
+                <button class="quiz-option" data-answer="3">100</button>
+            </div>
+
+            <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+
+            <button class="quiz-next" id="nextQuestion" disabled>
+                NEXT QUESTION ↗
+            </button>
+        </div>
+
+        <div class="quiz-finish" id="quizFinish" hidden>
+            <span class="eyebrow">CHALLENGE COMPLETE</span>
+            <div class="final-score" id="finalScore">0 / 3</div>
+            <h3 id="finalMessage">Keep exploring.</h3>
+            <p id="finalDescription"></p>
+            <button class="quiz-next" id="restartQuiz">
+                TRY AGAIN ↺
+            </button>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+   <footer class="site-footer">
+    <div class="footer-main">
+        <div class="footer-identity">
+            <span class="footer-code">B.02 / EXPLORABLE</span>
+            <h2>THE BINARY<br>QUESTION.</h2>
+            <p>Keep asking why.</p>
+        </div>
+
+        <div class="footer-details">
+            <div class="footer-group">
+                <span class="footer-label">COLLABORATORS</span>
+                <p>Md. Al Sabit</p>
+                <p>Saba Al Sazed</p>
+            </div>
+
+            <div class="footer-group">
+                <span class="footer-label">BUILT WITH</span>
+                <p>HTML · CSS · JavaScript</p>
+                <p>And a little help from ChatGPT.</p>
+            </div>
+
+            <a href="#top" class="back-to-top">BACK TO TOP ↑</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 THE BINARY QUESTION</span>
+        <span>MADE TO EXPLORE.</span>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
